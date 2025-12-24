@@ -1,0 +1,13 @@
+{
+  "name": "vibe-coding-kit",
+  "owner": {
+    "name": "Cungen"
+  },
+  "plugins": [
+    {
+      "name": "opensource-finder",
+      "source": "./plugins/opensource-finder",
+      "description": "opensource-finder agent, command and scripts"
+    }
+  ]
+}

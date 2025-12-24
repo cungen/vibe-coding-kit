@@ -1,0 +1,11 @@
+{
+  "name": "opensource-finder",
+  "version": "0.1.0",
+  "description": "Find open-source solutions on GitHub based on user requirements",
+  "author": {
+    "name": "Plugin Developer",
+    "email": "developer@example.com"
+  },
+  "homepage": "https://github.com/user/opensource-finder",
+  "keywords": ["github", "open-source", "tools", "libraries", "recommendations"]
+}
