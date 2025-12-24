@@ -19,6 +19,22 @@ Demonstrates the complete workflow for finding a web scraping library:
 - How to evaluate competing libraries
 - How to present trade-offs between simplicity and features
 
+### [`react-macos-web-backend-rpc.md`](react-macos-web-backend-rpc.md)
+**Finding a cross-platform React framework for macOS and web with backend RPC**
+
+Demonstrates the workflow for finding a framework that uses React for both macOS desktop and web applications with backend-as-a-service architecture:
+- Requirement analysis for cross-platform React development
+- Topic generation for desktop frameworks and code sharing solutions
+- Evaluation of architecture patterns and backend compatibility
+- Scoring based on production readiness and RPC support
+- Implementation strategy with monorepo approach
+
+**Key Learnings**:
+- How to analyze complex requirements involving multiple platforms
+- How to evaluate framework suitability for backend integration
+- How to recommend architecture patterns with implementation guidance
+- How to present trade-offs between different cross-platform approaches
+
 ### Workflow Template
 Each example follows this structure:
 
